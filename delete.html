@@ -41,9 +41,9 @@
 <div class="wrap">
 
 <header>
-  <div class="app">아레나 디렉터: e스포츠 구단 매니저 · Jiam Yun</div>
+  <div class="app">아레나 디렉터: e스포츠 구단 매니저 · 설아소프트 대표</div>
   <h1>데이터 삭제 안내</h1>
-  <p class="meta">앱: 아레나 디렉터: e스포츠 구단 매니저 (<code>com.seolasoft.arenadirector</code>) · 개발자: Jiam Yun</p>
+  <p class="meta">앱: 아레나 디렉터: e스포츠 구단 매니저 (<code>com.seolasoft.arenadirector</code>) · 개발자: 설아소프트 대표</p>
   <p class="meta lang"><a href="#en">English</a> · <a href="./ko.html">개인정보처리방침</a></p>
 </header>
 
@@ -78,7 +78,7 @@
 
 <div class="card">
   <h3>방법 5 — 이용 통계 끄기</h3>
-  <p>설정에서 이용 통계를 끄면 기기의 통계용 ID가 삭제되고, 이미 수집된 기록은 14개월 뒤 자동 삭제됩니다. 게임의 <strong>더보기 → 설정 → 정보 → 이용 통계 보내기(게임 개선용)</strong>를 끄면 그때부터 보내지 않고, 아직 보내지 않은 기록과 기기의 설치 ID를 지웁니다. 이미 보낸 기록은 그 ID로만 묶여 있어 운영자가 누구의 기록인지 알 수 없고, Google Analytics에서 14개월 뒤 지워집니다.</p>
+  <p>설정에서 이용 통계를 끄면 기기의 통계용 ID가 삭제되고, 이미 수집된 기록은 14개월 뒤 자동 삭제됩니다. 게임의 <strong>더보기 → 설정 → 정보 → 이용 통계 보내기(게임 개선용)</strong>를 끄면 그때부터 보내지 않고, 기기에 남은 통계 자료를 지우고 앱 인스턴스 ID를 새 값으로 바꿉니다(앱 2.5.0보다 낮은 버전은 설치 ID를 지웁니다). Firebase 설치 ID까지 없애려면 방법 2로 앱 데이터를 삭제하거나 앱을 삭제해 주세요. 이미 보낸 기록은 그 ID로만 묶여 있어 운영자가 누구의 기록인지 알 수 없고, Google Analytics에서 14개월 뒤 지워집니다.</p>
 </div>
 
 <h2>삭제되는 데이터</h2>
@@ -88,7 +88,7 @@
   <tr><td>설정·광고 동의 선택·기기 오류 기록</td><td>기기에만 있으며 방법 2로 <strong>완전 삭제</strong></td></tr>
   <tr><td>광고 ID와 광고 기록</td><td>운영자가 보관하지 않습니다. 방법 3으로 광고 ID를 재설정하면 기존 기록과의 연결이 끊어집니다. Google이 보관하는 기록은 Google의 정책에 따릅니다.</td></tr>
   <tr><td>RevenueCat 구매 기록(익명 사용자 ID 포함)</td><td>방법 4로 요청하면 <strong>삭제</strong></td></tr>
-  <tr><td>이용 통계(Google Analytics)</td><td>방법 5로 끄면 기기의 설치 ID와 보내지 않은 기록을 <strong>삭제</strong>. 이미 보낸 기록은 누구의 것인지 알 수 없게 되며 14개월 뒤 Google Analytics에서 삭제</td></tr>
+  <tr><td>이용 통계(Google Analytics)</td><td>방법 5로 끄면 기기에 남은 통계 자료를 <strong>삭제</strong>하고 통계용 ID를 새 값으로 바꿈. 이미 보낸 기록은 누구의 것인지 알 수 없게 되며 14개월 뒤 Google Analytics에서 삭제</td></tr>
   <tr><td>Google Play 결제 기록</td><td>Google이 자체 정책과 관련 법령(예: 전자상거래 거래 기록 보존 의무)에 따라 보관합니다. Google 계정의 구매 내역에서 확인할 수 있습니다.</td></tr>
 </table>
 
@@ -98,13 +98,13 @@
   <li><strong>In the Game</strong>: go to <em>More → Save / Load</em> (or Save / Load on the title screen) and tap <em>Delete</em> on a save to remove it from the device immediately.</li>
   <li><strong>Clear app data or uninstall</strong>: device <em>Settings → Apps → Arena Director → Storage → Clear data</em>, or uninstall the app, removes all game data on the device, including saves, settings, and consent choices. Menu names may vary by device.</li>
   <li><strong>Advertising ID</strong>: we do not store it. Reset or delete it in device <em>Settings → Privacy (or Google) → Ads</em>.</li>
-  <li><strong>Usage statistics</strong>: If you turn off usage statistics in Settings, the statistics ID on your device is deleted, and records already collected are deleted automatically after 14 months. To do so, turn off <em>More → Settings → About → Send usage stats (to improve the game)</em>. Nothing more is sent, and unsent records and the install ID are erased from the device. Records already sent are linked only to that ID, so we cannot tell whose they are, and Google Analytics deletes them after 14 months.</li>
+  <li><strong>Usage statistics</strong>: If you turn off usage statistics in Settings, the statistics ID on your device is deleted, and records already collected are deleted automatically after 14 months. To do so, turn off <em>More → Settings → About → Send usage stats (to improve the game)</em>. Nothing more is sent, statistics data left on the device is erased, and the app instance ID is replaced with a new value (app versions earlier than 2.5.0 erase the install ID). To remove the Firebase installation ID as well, clear the app's data or uninstall the app. Records already sent are linked only to that ID, so we cannot tell whose they are, and Google Analytics deletes them after 14 months.</li>
   <li><strong>Purchase records</strong>: if you bought an in-app product, Google Play and RevenueCat keep purchase records to verify it. To delete the record held by RevenueCat, email <a href="mailto:seolasoft@gmail.com?subject=%5BArena%20Director%5D%20Data%20deletion%20request">seolasoft@gmail.com</a> with the subject "[Arena Director] Data deletion request" and include your Google Play <strong>order number (starting with GPA)</strong>. We reply within 10 days and complete deletion within 30 days. Non-consumable products (Remove Ads, Director License, purchased house themes, Crest Pack) can be reapplied later with <em>Restore purchases</em> in the in-game shop using the same Google account.</li>
 </ul>
 <p>Deleted saves cannot be recovered (please delete any save files you exported yourself). Google Play keeps payment records under its own policies and applicable law; you can view them in your Google account's purchase history.</p>
 
 <footer>
-  <p>© 2026 Jiam Yun · <a href="./ko.html">개인정보처리방침</a> · <a href="./en.html">Privacy Policy (English)</a></p>
+  <p>© 2026 설아소프트 대표 · <a href="./ko.html">개인정보처리방침</a> · <a href="./en.html">Privacy Policy (English)</a></p>
 </footer>
 
 </div>
